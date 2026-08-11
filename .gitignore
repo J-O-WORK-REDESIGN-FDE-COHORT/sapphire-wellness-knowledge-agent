@@ -1,0 +1,74 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual Environment
+venv/
+env/
+ENV/
+a2a-server-env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Environment variables
+.env
+.env.local
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+a2a-server-venv/Include/site/python3.11/greenlet/greenlet.h
+a2a-server-venv/Scripts/alembic.exe
+a2a-server-venv/Scripts/arize-phoenix.exe
+a2a-server-venv/Scripts/distro.exe
+a2a-server-venv/Scripts/email_validator.exe
+a2a-server-venv/Scripts/f2py.exe
+a2a-server-venv/Scripts/fastapi.exe
+a2a-server-venv/Scripts/jp.py
+a2a-server-venv/Scripts/jsonpath_ng.exe
+a2a-server-venv/Scripts/jsonschema.exe
+a2a-server-venv/Scripts/mako-render.exe
+a2a-server-venv/Scripts/markdown-it.exe
+a2a-server-venv/Scripts/numpy-config.exe
+a2a-server-venv/Scripts/openai.exe
+a2a-server-venv/Scripts/opentelemetry-bootstrap.exe
+a2a-server-venv/Scripts/opentelemetry-instrument.exe
+a2a-server-venv/Scripts/phoenix.exe
+a2a-server-venv/Scripts/pygmentize.exe
+a2a-server-venv/Scripts/pystache-test.exe
+a2a-server-venv/Scripts/pystache.exe
+a2a-server-venv/Scripts/pywin32_postinstall.exe
+a2a-server-venv/Scripts/pywin32_postinstall.py
+a2a-server-venv/Scripts/pywin32_testall.exe
+a2a-server-venv/Scripts/pywin32_testall.py
+a2a-server-venv/Scripts/spacy.exe
+a2a-server-venv/Scripts/strawberry.exe
+a2a-server-venv/Scripts/tqdm.exe
+a2a-server-venv/Scripts/typer.exe
+a2a-server-venv/Scripts/weasel.exe
